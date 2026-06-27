@@ -1,0 +1,26 @@
+<?php
+$name = $_POST['name'];
+$email = $_POST['email'];
+$phone = $_POST['phone'];
+$message = $_POST['message'];
+
+$to = "anshuman.mishra12bio@gmail.com";
+$subject = "New Real Estate Inquiry";
+
+$body = "
+Name: $name
+
+Email: $email
+
+Phone: $phone
+
+Message:
+$message
+";
+
+$headers = "From: $email";
+
+mail($to, $subject, $body, $headers);
+
+echo "Success";
+?>
